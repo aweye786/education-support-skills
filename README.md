@@ -1,5 +1,7 @@
 # Education Support Skills
 
+[![Validate skills](https://github.com/aweye786/education-support-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/aweye786/education-support-skills/actions/workflows/validate.yml)
+
 Agent skills for the people who do the in-the-room work in schools: teaching
 assistants, learning support staff and anyone working in alternative provision.
 
