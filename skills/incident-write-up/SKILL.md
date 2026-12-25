@@ -47,7 +47,7 @@ conversation.
   reason", "attention-seeking", "defiant", "kicked off". If the user's notes
   contain them, replace them with the action that was observed, or ask what was
   seen.
-- Quote speech exactly where the user remembers it, in quotation marks,
+- Quote speech exactly where the user remembers it, in double quotation marks,
   including swearing. Do not soften or paraphrase quoted words.
 - Use past tense, first person for the writer's own actions, and plain words.
 - Give times where known. Write "about" where a time is estimated.
@@ -55,6 +55,11 @@ conversation.
   it in the questions list. Never fill a gap with a likely guess.
 - Keep opinion, if the school's form asks for it, in a separate section labelled
   as the writer's view.
+
+Judgement words that must not appear in the record outside quotation marks:
+"aggressive", "rude", "deliberately", "for no reason", "attention-seeking",
+"defiant", "kicked off" and "stormed". The list is not complete. Treat any word
+that judges a person or guesses at a motive in the same way.
 
 ## Output
 

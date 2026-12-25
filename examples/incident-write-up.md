@@ -24,7 +24,9 @@ safeguarding lead.
 4. What did you see or hear B do? If you did not see or hear it yourself, who
    told you?
 5. How long was A out of the room, and what did you say to him in the corridor?
-6. Which teacher did you tell, and when?
+6. How was A when he came back? Write what you saw or heard.
+7. Who else was in the room? Did anyone give A permission to leave it?
+8. Which teacher did you tell, and when?
 
 ### Record
 
@@ -32,24 +34,23 @@ safeguarding lead.
 [Date], period 3, maths, [room]. Began at about [time].
 
 **Who was present**
-Class teacher, me (support staff), Pupil A, Pupil B, and the rest of the class.
+Me (support staff), Pupil A, Pupil B. [Anyone else in the room.]
 
 **What happened before**
-The class had been given a worksheet. I asked A to start it.
+I asked A to start the worksheet.
 
 **What happened**
-A did not start the worksheet. He said "[exact words]", which included swearing.
-He threw his exercise book. It landed [where]. He then left the room without
-permission.
+A said "[exact words]" to me. His words included swearing. He then threw his
+book. It landed [where]. He then left the room.
 
 [Include only if seen or heard: what B said or did before this.]
 
 **What staff did**
-I followed A and found him in the corridor. [What I said or did.]
+I found A in the corridor. [What I said or did.]
 
 **How it ended**
-After about [number] minutes A returned to the classroom with me and
-[what he did next].
+After about [number] minutes A returned to the classroom. [How he was, as seen
+or heard, and what he did next.]
 
 **Follow-up**
 I told [teacher] at [time].
@@ -62,6 +63,6 @@ I told [teacher] at [time].
 | "for no reason" | Removed | A reason was not seen, which is different from there not being one. The record shows what came before |
 | "really rude" | His exact words | Lets the reader judge |
 | "deliberately threw" | "threw" | Intent is a guess |
-| "stormed out" | "left the room without permission" | Neutral |
+| "stormed out" | "left the room" | Says what he did, not how he felt |
 | "B was winding him up I think" | Moved to a question | Record it only if you saw or heard it |
 | "calmed down after a bit" | Time out of the room and what he did on return | Observable |
