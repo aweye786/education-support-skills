@@ -43,10 +43,27 @@ description: What it does. Use when ...
 The body must contain an `## Output` section and a `## Check before you finish`
 section.
 
+## Add the measurable rules to the checker
+
+A rule you can count or look up (a word limit, a required section, a banned
+word) must be checked against your example. In `scripts/check_examples.py`:
+
+1. Write a `check_...` function for your skill and add it to `CHECKERS`. A new
+   skill without one fails the check.
+2. Give each rule an entry in `RULES`.
+3. In `tests/test_check_examples.py`, add a passing example of your skill's
+   output to `PASSING` and a failing change for each rule to `FAILING`.
+
+Keep each list of words in the `SKILL.md` and read it from there. Do not write a
+check that needs judgement; say in the README that the rule is not checked. If
+an example fails, fix the example, not the rule.
+
 ## Before you open a pull request
 
 ```bash
 python3 scripts/validate.py
+python3 scripts/check_examples.py
+python3 -m unittest discover -s tests
 ```
 
-All skills must show `ok`.
+All skills must show `ok` and all tests must pass.

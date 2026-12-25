@@ -39,6 +39,32 @@ are also available as automated checks in
 [record-lint](https://github.com/aweye786/record-lint), a linter that flags
 judgement words and guessed motives in a record and leaves quoted speech alone.
 
+## How the rules are enforced
+
+A skill that says "ten words or fewer" should not ship an example with eleven.
+`scripts/check_examples.py` checks each worked example against the rules of its
+skill that can be decided without judgement, and CI runs it on every push and
+pull request.
+
+It checks the examples in this repository. It does not check what an agent writes
+when you use a skill, so read that yourself.
+
+| Skill | Checked automatically | Not checked |
+|---|---|---|
+| `de-escalation-script` | Three stages and three closing sections; three or four spoken lines per stage; ten words or fewer per line; no unquoted words that could be a line; none of the phrases under "Avoid" | Whether the lines are calm or blame anyone; whether both choices are acceptable; delivery advice; fitting on one page |
+| `visual-schedule` | Table columns; three to six numbered steps; five words or fewer; an end point and a symbol for each; print version has the same number of steps; change card rows and position, if there is one; two or three notes for the adult | Whether steps start with a verb; whether end points make sense; breaks and transitions; suitability for the pupil's age; invented rewards or details |
+| `differentiate-worksheet` | Objective stated; three marked versions with one title, no label words and the same question numbers; under 15 words per sentence in supported versions; no italics or underlining; a key words box and a worked example before question 1; notes mention each version | Whether the thinking demand is unchanged; reading level; active voice; one idea per sentence; a worked example for each later type of question; one verb per step; same facts and answers |
+| `incident-write-up` | Questions come before the record; seven headings in order; no listed judgement word outside double quotation marks; "Words changed" section exists | Whether anything was added that the notes did not say; judgement words that are not on the list; past tense; fairness; safeguarding; pupil names |
+
+Most of the guidance is in the right-hand column. A passing check means the
+countable rules hold, not that an example is good.
+
+A **word** is anything between spaces that contains a letter or digit, so "I'm"
+and "side-on" are one word each. A **sentence** ends at a full stop, question
+mark or exclamation mark, or at the end of a list item, table cell or paragraph.
+The exact definitions are at the top of
+[`check_examples.py`](scripts/check_examples.py).
+
 ## Install
 
 Copy the folders you want from `skills/` into your agent's skills directory.
@@ -95,18 +121,29 @@ The terminology is from schools in England, but the practice applies widely.
 ```
 skills/      one folder per skill, each with a SKILL.md
 examples/    an invented request and response for each skill
-scripts/     validate.py, which checks every skill's structure
+scripts/     validate.py (skill structure) and check_examples.py (example rules)
+tests/       tests for check_examples.py
 ```
 
 ## Development
 
+You need Python 3.10 or later and nothing else.
+
 ```bash
 python3 scripts/validate.py
+python3 scripts/check_examples.py
+python3 -m unittest discover -s tests
 ```
 
-The validator checks that every skill has valid frontmatter, a name that matches
-its folder, a description that says when to use it, the required sections, and a
-matching example. It runs on every push and pull request.
+- `validate.py` checks that every skill has valid frontmatter, a name that
+  matches its folder, a description that says when to use it, the required
+  sections and a matching example.
+- `check_examples.py` checks the examples against the rules listed under
+  [How the rules are enforced](#how-the-rules-are-enforced). Each failure shows
+  the file, line, rule and offending text.
+- The tests give every rule a passing and a failing case.
+
+All three run on every push and pull request.
 
 ## Contributing
 
