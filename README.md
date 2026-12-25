@@ -32,6 +32,13 @@ These skills encode the rules that experienced support staff already follow:
 - Say less, and say it calmly.
 - Never record more about a child than the job needs.
 
+## Checking the output
+
+Guidance written in prose can be ignored. The wording rules in `incident-write-up`
+are also available as automated checks in
+[record-lint](https://github.com/aweye786/record-lint), a linter that flags
+judgement words and guessed motives in a record and leaves quoted speech alone.
+
 ## Install
 
 Copy the folders you want from `skills/` into your agent's skills directory.
