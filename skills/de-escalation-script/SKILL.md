@@ -56,7 +56,8 @@ pupil cannot answer while upset.
 
 Write the script in three stages. Keep each stage to three or four spoken lines.
 A spoken line is one bullet or paragraph, with the words to say in double
-quotation marks. Put stage directions in brackets; they are not spoken lines.
+quotation marks. Put stage directions in brackets, or in a lead-in that ends
+with a colon; they are not spoken lines.
 
 1. **Early signs**: what to say when the pupil first shows they are struggling.
 2. **Escalated**: what to say when the pupil is refusing, shouting or leaving.
