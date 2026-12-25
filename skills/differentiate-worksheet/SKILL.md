@@ -42,7 +42,9 @@ Make three versions unless asked otherwise.
 
 For the supported versions:
 
-- Keep sentences under 15 words. Use one idea per sentence.
+- Keep sentences under 15 words. Use one idea per sentence. A sentence ends at a
+  full stop, question mark or exclamation mark, or at the end of a list item,
+  table cell or paragraph.
 - Use active voice and concrete nouns. Replace pronouns with the noun when
   there is any doubt about what they refer to.
 - Keep subject vocabulary that the objective needs. Explain it in a "Key words"
@@ -59,9 +61,11 @@ For the supported versions:
 ## Layout
 
 - Give every version the same title and the same question numbers, so the
-  class can mark together.
-- Do not label versions "easy" or "low". Use neutral marks such as a shape or
-  letter in the corner (▲ ● ■).
+  class can mark together. Number questions at the left margin and write any
+  steps inside a question as "Step 1:", "Step 2:".
+- Do not label versions "easy" or "low", or with "easier", "lower", "simple",
+  "basic", "support", "supported" or "higher". Use neutral marks in the heading:
+  ▲ for Core, ● for Supported and ■ for Highly supported.
 - Use left-aligned text, generous spacing and no italics or underlining.
 - Write for print in black and white.
 
