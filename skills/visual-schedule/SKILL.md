@@ -35,7 +35,8 @@ If the request does not say, produce a session strip.
 ## Rules for each step
 
 - Start with a verb the pupil can act on: "Read", "Cut", "Line up".
-- Use five words or fewer per step.
+- Use five words or fewer per step, not counting a bracketed end point on the
+  print version.
 - Give each step one symbol suggestion in square brackets, described plainly so
   staff can find it in whatever symbol set the school uses, for example
   `[symbol: pencil]`. Do not name a commercial symbol library.
@@ -63,7 +64,7 @@ State the change as fact, without apology or drama.
 
 1. The schedule as a table with columns: Step, What to do, Symbol, Finished when.
 2. A print-ready plain-text version with tick boxes.
-3. Two or three lines for the adult: when to show it, and how to refer back to it
+3. Two or three bullet points for the adult: when to show it, and how to refer back to it
    ("Check your schedule") instead of repeating spoken instructions.
 
 ## Check before you finish

@@ -13,7 +13,8 @@ Everything here is invented for illustration.
 ## Response
 
 Because he is in Year 10, this is a plain checklist with tick boxes and optional
-small symbols, not a primary-style board.
+small symbols, not a primary-style board. No reward is listed because none was
+mentioned; add one as a final step if the school has agreed one.
 
 ### Change card (show this first, before the lesson)
 
@@ -27,7 +28,7 @@ small symbols, not a primary-style board.
 
 | Step | What to do | Symbol | Finished when |
 |---|---|---|---|
-| 1 | Do the recap quiz | `[symbol: question mark]` | 5 questions answered |
+| 1 | Do the recap quiz | `[symbol: question mark]` | Last quiz question answered |
 | 2 | Read chapter 3, part one | `[symbol: open book]` | You reach the bookmark |
 | 3 | Take a movement break | `[symbol: person walking]` | 3-minute timer ends |
 | 4 | Read chapter 3, part two | `[symbol: open book]` | The chapter ends |
@@ -39,7 +40,7 @@ small symbols, not a primary-style board.
 ```
 ENGLISH - ROOM 12 TODAY
 
-[ ] 1. Do the recap quiz          (5 questions)
+[ ] 1. Do the recap quiz          (all questions)
 [ ] 2. Read chapter 3, part one   (to the bookmark)
 [ ] 3. Take a movement break      (3 minutes)
 [ ] 4. Read chapter 3, part two   (to the end)
@@ -55,5 +56,3 @@ ENGLISH - ROOM 12 TODAY
   following the plan and not leaving the lesson.
 - When he asks what is next, point to the strip and say "Check your schedule"
   instead of repeating the instructions.
-- No reward is listed because none was mentioned. Add one as a final step if
-  the school has agreed one.
