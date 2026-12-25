@@ -27,14 +27,12 @@ Say quietly, beside her, not across the room:
 ### 2. Escalated (refusing or shouting)
 
 - "I can see this is hard right now."
-- "I'm not taking it. You choose where it goes."
-- "Bag or drawer. I'll come back in a minute."
-- *(walk away and help someone else)*
+- "I'm not taking it. Bag or drawer?"
+- *(walk away, help someone else, then come back)*
 
 If she stands to leave:
 
-- "You can take two minutes outside the door."
-- "I'd like you back. Your seat is here."
+- "You can take two minutes outside. Your seat's here."
 
 To get help without drama, to a colleague: "Could you take over here for a
 moment, please?"
